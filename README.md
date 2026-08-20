@@ -15,6 +15,8 @@ Estudante de Engenharia de Controle e Automação (CEFET/RJ), com foco em automa
 
 **[projeto-IC](https://github.com/pd0107/projeto-IC)** — site interativo com os resultados da minha pesquisa de Iniciação Científica: gráfico de viscosidade × temperatura construído do zero em Canvas API, tabela de dados filtrável e ordenável, exportação em CSV.
 
+🔗 Demo: https://projeto-gbdiiajoh-pd-s-projects2.vercel.app
+
 ## Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
